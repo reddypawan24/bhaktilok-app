@@ -612,17 +612,17 @@ const SVC=[['mala','#FDE3CC','#B8440A'],['music','#FBE0E3','#B0344A'],['tv','#ED
 /* Today's Bhakti: the hero (Evening Aarti) follows the time of day; each tile carries a live hint */
 const FG=[['Bhajan & Aarti','fi-bhajan.png','linear-gradient(145deg,#EE5A3A,#C2375E)','#C2375E'],['Bhakti TV','fi-tv.png','linear-gradient(145deg,#9C3AA6,#DB5698)','#9C3AA6'],['Wallpapers','fi-wall.png','linear-gradient(145deg,#33AE72,#15583A)','#15583A'],['Ringtones','fi-ring.png','linear-gradient(145deg,#7B4FE2,#46A0EA)','#5B6FE6'],['Face Reading','fi-face.png','linear-gradient(145deg,#2468E6,#0E2C64)','#0E2C64'],['Palm Reading','fi-palm.png','linear-gradient(145deg,#F6C816,#E8621A)','#E8621A']];
 const TB=[['Mantras','fi-mantra.png','Chant 108 · 3 min','focusjap'],['Wallpapers','fi-wall.png','New: Krishna','toast:Opening Wallpapers'],['Bhakti Alarm','fi-alarm.png','','alarm'],['Palm Reading','fi-palm.png','Free reading','toast:Opening Palm Reading'],['Face Reading','fi-face.png','Scan in 30 sec','toast:Opening Face Reading']];
-const FAV=[['ish1','mala','Krishna Gayatri Mantra','krishna-flute.jpg','play','82% 50%'],['w2','image','Krishna','ish-krishna-swing.jpg','set','40% 50%'],['r1','bell','Tu Hi Sahara','rk-ringtone.jpg','play','43% 50%']];
-const PM=[['m1','Sita Ram','baba-sitaram.jpg','50% 25%','0:17','5.1k','56k'],['m2','Om Krishnaya Vasudevaya','krishna-standing.jpg','50% 20%','0:30','3.1k','25.8k'],['m3','Krishna Gayatri Mantra','krishna-gayatri.jpg','50% 10%','0:30','2.3k','15.0k'],['m4','Ganesh Mantra','th-ganesh.jpg','50% 30%','0:20','1.8k','9.6k']];
-const TRACK={ish1:{t:'Krishna Gayatri Mantra',img:'krishna-flute.jpg',dur:30},r1:{t:'Tu Hi Sahara',img:'rk-ringtone.jpg',dur:30},aarti:{t:'Jai Ganesh Deva',img:'th-ganesh.jpg',dur:40}};
+const FAV=[['ish1','mala','Krishna Gayatri Mantra','ph-krishna.jpg','play','82% 50%'],['w2','image','Krishna','ph-jhula.jpg','set','40% 50%'],['r1','bell','Tu Hi Sahara','ph-sahara.jpg','play','43% 50%']];
+const PM=[['m1','Sita Ram','ph-ram.jpg','50% 50%','0:17','5.1k','56k'],['m2','Om Krishnaya Vasudevaya','ph-murli.jpg','70% 40%','0:30','3.1k','25.8k'],['m3','Krishna Gayatri Mantra','ph-kmantra.jpg','50% 40%','0:30','2.3k','15.0k'],['m4','Ganesh Mantra','ph-ganesha.jpg','50% 30%','0:20','1.8k','9.6k']];
+const TRACK={ish1:{t:'Krishna Gayatri Mantra',img:'ph-krishna.jpg',dur:30},r1:{t:'Tu Hi Sahara',img:'ph-sahara.jpg',dur:30},aarti:{t:'Jai Ganesh Deva',img:'ph-ganesha.jpg',dur:40}};
 PM.forEach(m=>TRACK[m[0]]={t:m[1],img:m[2],dur:+m[4].split(':')[1]+60*+m[4].split(':')[0]});
 
 /* Your Favourites: the user's 5 favourite gods, across mantras, aarti, wallpapers and ringtones */
-const RAMC='width:269%;height:auto;max-width:none;position:absolute;left:-154%;top:-4%';
-const GODS=[['Krishna','d-krishna.jpg',''],['Radha','d-radha.jpg',''],['Ganesha','d-ganesha.jpg',''],['Shiva','th-shiva.jpg','object-position:75% 40%'],['Ram','tv-1.jpg',RAMC]];
+
+const GODS=[['Krishna','god-krishna.jpg',''],['Radha','god-radha.jpg',''],['Ganesha','god-ganesha.jpg',''],['Shiva','god-shiva.jpg',''],['Ram','god-ram.jpg','']];
 const CAT={Mantra:['#B8440A','mala','linear-gradient(160deg,#FFF1E2,#FFD4AC)'],Aarti:['#B0344A','diya','linear-gradient(160deg,#FFEDEE,#F7C3CB)'],Wallpaper:['#2F7D5B','image','linear-gradient(160deg,#E9F6EE,#BFE4CD)'],Ringtone:['#6A3FB2','bell','linear-gradient(160deg,#F2EDFD,#D6C8F6)']};
-const FV=[['ish1','Krishna','Mantra','Krishna Gayatri','krishna-flute.jpg','object-position:70% 50%','play'],['w3','Radha','Wallpaper','Radha Krishna','krishna-sea.jpg','object-position:50% 50%','set'],['aarti','Ganesha','Aarti','Jai Ganesh Deva','th-ganesh.jpg','','play'],['shm','Shiva','Mantra','Namah Shivaya','fb-shivaratri.jpg','object-position:0% 50%','play'],['r1','Krishna','Ringtone','Tu Hi Sahara','rk-ringtone.jpg','object-position:43% 50%','play'],['rmm','Ram','Mantra','Jai Shri Ram','tv-1.jpg','width:241%;height:auto;max-width:none;position:absolute;left:-141%;top:0','play'],['w2','Krishna','Wallpaper','Jhula Krishna','ish-krishna-swing.jpg','object-position:40% 50%','set']];
-TRACK.shm={t:'Om Namah Shivaya',img:'fb-shivaratri.jpg',dur:30};TRACK.rmm={t:'Shri Ram Jai Ram',img:'tv-1.jpg',dur:30};
+const FV=[['ish1','Krishna','Mantra','Krishna Gayatri','ph-krishna.jpg','object-position:50% 25%','play'],['w3','Radha','Wallpaper','Radha Krishna','ph-radhakrishna.jpg','object-position:55% 20%','set'],['aarti','Ganesha','Aarti','Jai Ganesh Deva','ph-ganesha.jpg','object-position:50% 40%','play'],['shm','Shiva','Mantra','Namah Shivaya','ph-shiva.jpg','object-position:55% 35%','play'],['r1','Krishna','Ringtone','Tu Hi Sahara','ph-sahara.jpg','object-position:50% 45%','play'],['rmm','Ram','Mantra','Jai Shri Ram','ph-ram.jpg','object-position:50% 20%','play'],['w2','Krishna','Wallpaper','Jhula Krishna','ph-jhula.jpg','object-position:48% 50%','set']];
+TRACK.shm={t:'Om Namah Shivaya',img:'ph-shiva.jpg',dur:30};TRACK.rmm={t:'Shri Ram Jai Ram',img:'ph-ram.jpg',dur:30};
 const S=new Map();
 const A=p=>'assets/'+p;
 /* Tap-Om hint: shown once, on one phone only, hides itself after 6 s and never returns once seen */
@@ -706,8 +706,8 @@ const SHIVA=`<svg viewBox="0 0 160 132" preserveAspectRatio="xMidYMid slice" ari
 </svg>`;
 const FESTS=[
  {n:'Makar Sankranti / Pongal',d:'Fri, 15 January 2027',left:25,img:'fb-pongal.jpg',alt:'Pongal pot boiling over with sugarcane, marigolds and kolam at sunrise',w:'100%',pos:'72% 55%',bg:'#6E2F0A',shade:'linear-gradient(90deg,rgba(92,38,6,.9) 0%,rgba(92,38,6,.62) 44%,rgba(92,38,6,0) 74%)'},
- {n:'Vasant Panchami',d:'Thu, 11 February 2027',left:52,img:'fb-saraswati.jpg',alt:'Goddess Saraswati with her veena and marigold garlands',w:'50%',pos:'50% 36%',bg:'linear-gradient(180deg,#F0662A,#F2852A)',shade:'linear-gradient(90deg,rgba(150,50,0,.22),rgba(150,50,0,0) 60%)'},
- {n:'Maha Shivaratri',d:'Sat, 6 March 2027',left:75,img:'fb-shivaratri.jpg',alt:'Lord Shiva in meditation with trishul and damaru',w:'56%',pos:'0% 50%',bg:'linear-gradient(180deg,#A3180F,#B3220F)',shade:''}];
+ {n:'Vasant Panchami',d:'Thu, 11 February 2027',left:52,img:'ph-saraswati.jpg',alt:'Goddess Saraswati with her veena and marigold garlands',w:'50%',pos:'50% 38%',bg:'linear-gradient(180deg,#F0662A,#F2852A)',shade:'linear-gradient(90deg,rgba(150,50,0,.22),rgba(150,50,0,0) 60%)'},
+ {n:'Maha Shivaratri',d:'Sat, 6 March 2027',left:75,img:'ph-shiva.jpg',alt:'White statue of Lord Shiva in meditation',w:'56%',pos:'55% 30%',bg:'linear-gradient(180deg,#A3180F,#B3220F)',shade:''}];
 setInterval(()=>{document.querySelectorAll('.fcar').forEach(fc=>{if(fc.matches(':hover'))return;const step=fc.clientWidth-20,i=Math.round(fc.scrollLeft/step);fc.scrollTo({left:((i+1)%FESTS.length)*step,behavior:'smooth'})})},4000);
 
 function orbRing(done){const C=2*Math.PI*34;
@@ -762,12 +762,12 @@ const fmt=s=>{s=Math.floor(s);return Math.floor(s/60)+':'+String(s%60).padStart(
 /* Vertical feed: Popular Mantra to Bhakti TV, one swipeable post per section */
 const FEED=[
  {k:'pm',t:'Popular Mantra',s:'Most chanted this week',ty:'Mantra',ic:'mala',a:'play',lk:'5.1k',sh:'1.2k',it:PM.map(m=>[m[0],m[1],m[2],'object-position:'+m[3],m[4]])},
- {k:'wall',t:'Wallpapers',s:'Keep your god close, all day',ty:'Wallpaper',ic:'image',a:'set',lk:'3.4k',sh:'860',it:[['w5','Jhula Krishna','ish-krishna-swing.jpg','object-position:40% 50%','HD'],['w6','Radha Krishna','krishna-sea.jpg','object-position:58% 50%','HD'],['w7','Moonlit Krishna','krishna-swing.jpg','object-position:45% 50%','HD'],['w8','Mahadev','fb-shivaratri.jpg','object-position:0% 50%','HD']]},
- {k:'bh',t:'Bhajan & Aarti',s:'Morning and evening aarti',ty:'Aarti',ic:'diya',a:'play',lk:'2.7k',sh:'640',it:[['ish1','Krishna Gayatri','krishna-flute.jpg','object-position:75% 50%','0:30'],['bh1','Saraswati Vandana','fb-saraswati.jpg','object-position:100% 50%','0:40'],['shm','Om Namah Shivaya','fb-shivaratri.jpg','object-position:0% 50%','0:30']]},
- {k:'rt',t:'Ringtones',s:'Hear a bhajan every time it rings',ty:'Ringtone',ic:'bell',a:'play',lk:'1.9k',sh:'410',it:[['r1','Tu Hi Sahara','rk-ringtone.jpg','object-position:43% 50%','0:30'],['r2','Govind Bolo','krishna-swing.jpg','object-position:45% 50%','0:25']]},
- {k:'tv',t:'Bhakti TV',s:'Kathas, darshan and puja vidhi',ty:'Video',ic:'tv',a:'watch',lk:'4.2k',sh:'1.5k',it:[['v1','Ram Bhakti Katha','tv-1.jpg','object-position:50% 30%','12 min'],['v2','Kailasa Temple, Ellora','tv-kailash.jpg','object-position:50% 50%','8 min'],['v3','Shubh Swastik Darshan','tv-hero.jpg','object-position:50% 40%','5 min'],['v4','Nariyal Puja Vidhi','tv-2.jpg','object-position:50% 50%','6 min']]}
+ {k:'wall',t:'Wallpapers',s:'Keep your god close, all day',ty:'Wallpaper',ic:'image',a:'set',lk:'3.4k',sh:'860',it:[['w5','Jhula Krishna','ph-jhula.jpg','object-position:48% 50%','HD'],['w6','Radha Krishna','ph-radhakrishna.jpg','object-position:55% 30%','HD'],['w7','Murli Krishna','ph-murli.jpg','object-position:70% 40%','HD'],['w8','Mahadev','ph-shiva.jpg','object-position:55% 35%','HD']]},
+ {k:'bh',t:'Bhajan & Aarti',s:'Morning and evening aarti',ty:'Aarti',ic:'diya',a:'play',lk:'2.7k',sh:'640',it:[['ish1','Krishna Gayatri','ph-krishna.jpg','object-position:50% 25%','0:30'],['bh1','Saraswati Vandana','ph-saraswati.jpg','object-position:50% 40%','0:40'],['shm','Om Namah Shivaya','ph-shiva.jpg','object-position:55% 35%','0:30']]},
+ {k:'rt',t:'Ringtones',s:'Hear a bhajan every time it rings',ty:'Ringtone',ic:'bell',a:'play',lk:'1.9k',sh:'410',it:[['r1','Tu Hi Sahara','ph-sahara.jpg','object-position:50% 50%','0:30'],['r2','Govind Bolo','ph-murli.jpg','object-position:70% 40%','0:25']]},
+ {k:'tv',t:'Bhakti TV',s:'Kathas, darshan and puja vidhi',ty:'Video',ic:'tv',a:'watch',lk:'4.2k',sh:'1.5k',it:[['v1','Ram Bhakti Katha','ph-hanuman.jpg','object-position:50% 30%','12 min'],['v2','Kailasa Temple, Ellora','ph-kailasa.jpg','object-position:50% 50%','8 min'],['v3','Ganga Aarti, Varanasi','ph-aarti.jpg','object-position:60% 40%','5 min'],['v4','Puja Thali Vidhi','ph-puja.jpg','object-position:50% 50%','6 min']]}
 ];
-TRACK.bh1={t:'Saraswati Vandana',img:'fb-saraswati.jpg',dur:40};TRACK.r2={t:'Govind Bolo',img:'krishna-swing.jpg',dur:25};
+TRACK.bh1={t:'Saraswati Vandana',img:'ph-saraswati.jpg',dur:40};TRACK.r2={t:'Govind Bolo',img:'ph-murli.jpg',dur:25};
 const FEEDID={};FEED.forEach(f=>FEEDID[f.it[0][0]]=1);
 const FVW={pm:'56k',wall:'32k',bh:'21k',rt:'18k',tv:'44k'};
 const pad2=n=>String(n).padStart(2,'0');
@@ -785,7 +785,7 @@ function alarmCard(T,st){const on=st.alarm;
  return `<div class="blk"><div class="bh"><h3>Bhakti Alarm<small>Wake up to a mantra, every day</small></h3><button class="lk" data-act="toast:${T.opening('Bhakti Alarm')}">${T.more} ${ic('chevR',14)}</button></div>
   <div class="al-c ${on?'on':''}"><div class="al-top"><div class="al-t"><small>${on?'Every day':'Alarm off'}</small><b>6:15<i>AM</i></b></div><button class="al-sw" role="switch" aria-checked="${on}" aria-label="Bhakti Alarm" data-act="alarm"><i></i></button></div>
   <div class="al-days">${['S','M','T','W','T','F','S'].map(d=>`<span>${d}</span>`).join('')}</div>
-  <div class="al-ft"><img class="al-img" src="${A('fb-shivaratri.jpg')}" alt="" style="object-position:0% 50%"><div class="al-m"><b>Om Namah Shivaya</b><small>Wakes you with this mantra</small></div><button class="al-ed" data-act="toast:Edit alarm" aria-label="Edit alarm">${ic('edit',15)}Edit</button></div></div></div>`}
+  <div class="al-ft"><img class="al-img" src="${A('god-shiva.jpg')}" alt=""><div class="al-m"><b>Om Namah Shivaya</b><small>Wakes you with this mantra</small></div><button class="al-ed" data-act="toast:Edit alarm" aria-label="Edit alarm">${ic('edit',15)}Edit</button></div></div></div>`}
 function fpSync(t){const i=Math.max(0,Math.round(t.scrollLeft/t.clientWidth)),a=t.closest('.fp');a.querySelector('[data-ct]').textContent=pad2(i+1)+' / '+pad2(+t.dataset.n);a.querySelectorAll('.fp-dots i').forEach((d,k)=>d.classList.toggle('on',k===i))}
 const ZSK=['Mesh','Vrishabh','Mithun','Kark','Simha','Kanya','Tula','Vrishchik','Dhanu','Makar','Kumbh','Meen'];
 const ZRG=['21 Mar – 19 Apr','20 Apr – 20 May','21 May – 20 Jun','21 Jun – 22 Jul','23 Jul – 22 Aug','23 Aug – 22 Sep','23 Sep – 22 Oct','23 Oct – 21 Nov','22 Nov – 21 Dec','22 Dec – 19 Jan','20 Jan – 18 Feb','19 Feb – 20 Mar'];
