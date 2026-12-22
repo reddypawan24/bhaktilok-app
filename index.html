@@ -627,7 +627,7 @@ const S=new Map();
 const A=p=>'assets/'+p;
 /* Tap-Om hint: shown once, on one phone only, hides itself after 6 s and never returns once seen */
 let hintUsed=false;
-function hintOK(){let seen=false;try{seen=localStorage.getItem('bl-hint')==='1'}catch(e){}if(seen||hintUsed)return false;hintUsed=true;return true}
+function hintOK(){if(hintUsed)return false;hintUsed=true;return true}
 function hintDone(){try{localStorage.setItem('bl-hint','1')}catch(e){}}
 function init(ph){return{lang:ph.dataset.lang||'en',steps:[0,0,0],streak:6,target:108,rashi:0,alarm:false,play:null,sheet:null,set:{},liked:{},saved:{},toast:null,quick:false,hint:hintOK(),fi:0}}
 
@@ -806,7 +806,6 @@ function render(ph){
   const s=ph.querySelector('.scr');s.scrollTop=y;
   ph.querySelectorAll('[data-keep]').forEach(e=>{if(keep[e.dataset.keep]!=null)e.scrollLeft=keep[e.dataset.keep]});
   const hd=s.querySelector('.hd'),stick=()=>hd.classList.toggle('stuck',s.scrollTop>8);stick();s.addEventListener('scroll',stick,{passive:true});
-  if(st.hint&&!st.hintT)st.hintT=setTimeout(()=>{if(st.hint){st.hint=false;hintDone();render(ph)}},6000);
   const fc=ph.querySelector('.fcar');if(fc)fc.addEventListener('scroll',()=>{const i=Math.max(0,Math.min(FESTS.length-1,Math.round(fc.scrollLeft/(fc.clientWidth-20))));if(i!==st.fi){st.fi=i;fc.parentNode.querySelectorAll('.fdots span').forEach((d,k)=>d.classList.toggle('on',k===i))}},{passive:true});
 }
 function toast(ph,m){const st=S.get(ph);st.toast=m;render(ph);clearTimeout(ph._t);ph._t=setTimeout(()=>{st.toast=null;render(ph)},1700)}
