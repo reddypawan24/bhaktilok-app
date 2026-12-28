@@ -403,6 +403,58 @@ footer{padding:40px 0 70px;color:var(--ink2);font-size:13px;border-top:1px solid
 .mini small{font-size:11px;color:var(--ink2)}
 .mini .pg{position:absolute;left:0;bottom:0;height:3px;background:var(--saffron)}
 .mini .pb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--cta)}
+/* profile page */
+.pg{position:absolute;inset:0;z-index:7;background:var(--bg);overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding-bottom:calc(32px + env(safe-area-inset-bottom));animation:pgin .26s cubic-bezier(.2,.8,.2,1)}
+.pg::-webkit-scrollbar{display:none}
+@keyframes pgin{from{transform:translateX(28px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.pg{animation:none}}
+.pg-h{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:4px;padding:calc(8px + env(safe-area-inset-top)) 16px 8px 6px;background:var(--bg)}
+.pg-h button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
+.pg-h h2{font-size:19px;font-weight:700;color:var(--ink);margin:0}
+.pc{position:relative;overflow:hidden;margin:4px 16px 0;border-radius:24px;padding:22px 18px 20px;color:#FFF3E0;text-align:center;background:radial-gradient(110% 120% at 50% 0%,#8A2A1C 0%,var(--maroon) 50%,var(--maroon2) 100%)}
+.pc>svg.pc-w{position:absolute;left:50%;top:60px;width:330px;height:330px;margin:-165px 0 0 -165px;color:var(--gold);opacity:.26;pointer-events:none}
+.pc-av{position:relative;width:76px;height:76px;border-radius:50%;margin:0 auto 13px;display:grid;place-items:center;color:var(--cta);background:#FFF6E8;box-shadow:0 0 0 3px var(--maroon),0 0 0 4.5px var(--gold)}
+.pc b{position:relative;display:block;font-size:21px;line-height:1.25;font-weight:700}
+.pc small{position:relative;display:block;font-size:14px;color:#F3D6BD;margin-top:3px}
+.pc .btn{position:relative;width:100%;margin-top:18px;background:#FFE3B8;color:var(--maroon)}
+.pg-g{margin:24px 16px 0}
+.pg-g h3{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 10px}
+.pg-l{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.pg-r{width:100%;min-height:58px;padding:9px 12px 9px 12px;display:flex;align-items:center;gap:12px;text-align:left;font-size:15px;font-weight:500;color:var(--ink)}
+.pg-r+.pg-r{border-top:1px solid var(--line)}
+.pg-i{width:38px;height:38px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--tint);color:var(--cta)}
+.pg-r span{flex:1;min-width:0;line-height:1.35}
+.pg-r span small{display:block;font-size:13px;font-weight:400;color:var(--ink2)}
+.pg-r span small.hl{color:var(--link);font-weight:500}
+.pg-r em{font-style:normal;font-size:14px;font-weight:400;color:var(--ink2);flex:none}
+.pg-f{display:flex}
+.pg-f img{width:26px;height:26px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff}
+.pg-f img+img{margin-left:-12px}
+.pg-r>svg{color:#A8988A;flex:none}
+.pg-r:active{background:var(--tint)}
+.pg-r.dng .pg-i{background:#FBE4E1;color:#B3261E}
+.pg-v{text-align:center;font-size:12.5px;color:var(--ink2);margin-top:22px}
+.gp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;margin:4px 0 20px}
+.gp button{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13.5px;font-weight:500;color:var(--ink2);padding:4px 0}
+.gp .av{position:relative;width:72px;height:72px}
+.gp img{width:72px;height:72px;border-radius:50%;object-fit:cover;opacity:.55;filter:saturate(.5)}
+.gp .on{color:var(--ink);font-weight:600}
+.gp .on img{opacity:1;filter:none;box-shadow:0 0 0 2.5px var(--bg),0 0 0 5px var(--saffron)}
+.gp i{position:absolute;right:-3px;bottom:-1px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--cta);color:#fff;box-shadow:0 0 0 2.5px var(--bg)}
+.lp{display:grid;gap:10px;margin-top:14px}
+.lp button{min-height:64px;padding:8px 16px;border-radius:16px;background:#fff;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:space-between;text-align:left;color:var(--ink)}
+.lp b{display:block;font-size:16px;font-weight:600;line-height:1.35}
+.lp small{font-size:13px;color:var(--ink2)}
+.lp i{width:26px;height:26px;border-radius:50%;border:2px solid #D9C7B1;display:grid;place-items:center;color:#fff;flex:none}
+.lp .on{border-color:var(--saffron);background:#FFF6EA}
+.lp .on i{background:var(--cta);border-color:var(--cta)}
+.sh-b{display:grid;gap:10px}
+.sh-b .btn{width:100%}
+.btn.sec{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.btn.sec.dng{color:#B3261E}
+.sh-d{margin:0 0 18px;border-top:1px solid var(--line)}
+.sh-d div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.sh-d dt{color:var(--ink2)}.sh-d dd{margin:0;font-weight:600;color:var(--ink)}
 /* sheets + toast */
 .veil{position:absolute;inset:0;background:rgba(30,12,6,.45);z-index:8;animation:fi .2s}
 .sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:28px 28px 0 0;padding:10px 18px 26px;z-index:9;animation:su .28s cubic-bezier(.2,.8,.2,1)}
@@ -457,7 +509,7 @@ footer{padding:40px 0 70px;color:var(--ink2);font-size:13px;border-top:1px solid
 .btn.pri{background:linear-gradient(180deg,#F7832E,#D2560E);color:#fff;box-shadow:0 8px 20px rgba(243,107,18,.35)}
 @keyframes su{from{transform:translateY(100%)}}
 @keyframes fi{from{opacity:0}}
-.toast{position:absolute;left:50%;bottom:120px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;padding:10px 16px;border-radius:999px;z-index:10;white-space:nowrap;animation:fi .2s}
+.toast{position:absolute;left:50%;bottom:120px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;padding:10px 16px;border-radius:22px;z-index:10;width:max-content;max-width:calc(100% - 32px);text-align:center;line-height:1.45;animation:fi .2s}
 @media (max-width:900px){.stage{grid-template-columns:1fr}.notes{position:static}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
@@ -585,18 +637,18 @@ const I={
   coachT:'Tap ॐ',coachS:"Today's 3 tasks, in one tap",gotit:'Got it',howMany:'How many times to chant?',times:'Times',inf:'Infinite',
   opening:x=>'Opening '+x,done:'Done ✓',chantGo:n=>'Chanting started · '+n+' times 🙏',shared:'Devotion shared',allDone:"All 3 done today! 🔥",alarmT:'Alarm set for 6:15 AM',alarmOff:'Alarm off',saved:'Saved',close:'Close',orbA:(d)=>`Today's practice, ${d} of 3 done. Open.`},
  te:{name:'తెలుగు',tag:'ప్రతి రోజూ భక్తితో',profile:'ప్రొఫైల్, సెట్టింగ్‌లు',streak:'రోజుల వరుస',date:'సోమవారం · 21 డిసెంబర్',sunrise:'సూర్యోదయం',sunset:'సూర్యాస్తమయం',left:'అస్తమయానికి 2 గం 22 ని',leftT:'2 గం 22 ని',leftL:'సూర్యాస్తమయానికి',
-  up:'రాబోయే పండుగ',fest:'మకర సంక్రాంతి / పొంగల్',fdate:'శుక్ర, 15 జనవరి 2027',days:n=>n+' రోజులు ఉంది',features:'సేవలు',more:'మరిన్ని',
+  up:'రాబోయే పండుగ',fest:'మకర సంక్రాంతి / పొంగల్',fdate:'శుక్ర, 15 జనవరి 2027',days:n=>'ఇంకా '+n+' రోజులు',features:'భక్తి సేవలు',more:'మరిన్ని',
   svc:['మంత్రాలు','భజన & ఆరతి','భక్తి TV','వాల్‌పేపర్లు','రింగ్‌టోన్లు','భక్తి అలారం','ముఖ జ్యోతిష్యం','హస్త రేఖలు'],
-  fav:'మీ ఇష్టమైనవి',favSub:'కృష్ణుని కోసం',types:['మంత్రం','వాల్‌పేపర్','రింగ్‌టోన్'],play:'ప్లే',pause:'ఆపు',set:'పెట్టు',
+  fav:'మీ ఇష్టమైనవి',favSub:'కృష్ణుని కోసం',types:['మంత్రం','వాల్‌పేపర్','రింగ్‌టోన్'],play:'ప్లే',pause:'ఆపు',set:'సెట్',
   horo:'నేటి రాశిఫలం',horoSub:'మీ రాశిని నొక్కండి',today:'ఈ రోజు',zod:['మేషం','వృషభం','మిథునం','కర్కాటకం','సింహం','కన్య','తుల','వృశ్చికం','ధనుస్సు','మకరం','కుంభం','మీనం'],
   zt:['ఈ రోజు మీరు ఉత్సాహంగా ఉంటారు, కొత్త పనులు ప్రారంభించడానికి మంచి రోజు. పెద్దల ఆశీర్వాదం తీసుకోండి, ఏ పనిలోనూ తొందరపడకండి.','ఓపిక పట్టండి; ఆగిన పని ముందుకు సాగుతుంది.','మాటలతో లాభం కలుగుతుంది; స్నేహితులను కలవండి.','మనసు ఆనందంగా ఉంటుంది, పాత మిత్రుడిని కలిసే అవకాశం.','ఆత్మవిశ్వాసం పెరుగుతుంది, నాయకత్వ అవకాశం వస్తుంది.','పనిలో క్రమశిక్షణ వల్ల లాభం.','సంబంధాలలో సమతుల్యత పాటించండి; రోజు ప్రశాంతంగా ఉంటుంది.','లోతైన ఆలోచనతో సమస్యకు పరిష్కారం దొరుకుతుంది.','ప్రయాణానికి లేదా కొత్తది నేర్చుకోవడానికి మంచి సమయం.','కష్టానికి తగిన ఫలితం దక్కుతుంది; ఓపిక పట్టండి.','కొత్త ఆలోచనలు వస్తాయి; వాటిని రాసుకోండి.','భక్తి, ధ్యానంతో మనశ్శాంతి లభిస్తుంది.'],
   lnum:'అదృష్ట సంఖ్య',lcol:'అదృష్ట రంగు',cols:['ఎరుపు','తెలుపు','ఆకుపచ్చ','వెండి','బంగారు','ఆకుపచ్చ','నీలం','ముదురు ఎరుపు','పసుపు','నలుపు','ఆకాశ నీలం','గులాబీ'],
   pop:'ప్రసిద్ధ మంత్రాలు',views:'వీక్షణలు',chant:'జపం ప్రారంభించండి',like:'ఇష్టం',dl:'డౌన్‌లోడ్',share:'షేర్',saveA:'సేవ్',
   practice:'నేటి సాధన',tasks:['ఆరతి సమయం','108 సార్లు జపం','భక్తిని పంచుకోండి'],taskSub:['జై గణేశ దేవా · వినండి','ఓం కృష్ణాయ వాసుదేవాయ','దివ్య స్టేటస్ పంపండి'],alarm:'ఉదయం అలారం పెట్టండి',alarmOn:'అలారం · ఉదయం 6:15',alarmSub:'నీమ్ కరోలి బాబా దివ్య దర్శనం',
-  coachT:'ॐ నొక్కండి',coachS:'నేటి 3 పనులు, అలారం ఒక్క టచ్‌లో',gotit:'సరే',howMany:'ఎన్ని సార్లు జపించాలి?',times:'సార్లు',inf:'అనంతం',
-  opening:x=>x+' తెరుస్తోంది',done:'పూర్తయింది ✓',chantGo:n=>'జపం మొదలైంది · '+n+' సార్లు 🙏',shared:'భక్తిని పంచుకున్నారు',allDone:'ఈ రోజు 3 పనులూ పూర్తి! 🔥',alarmT:'అలారం ఉదయం 6:15కి',alarmOff:'అలారం ఆఫ్',saved:'సేవ్ అయింది',close:'మూసివేయి',orbA:(d)=>`నేటి సాధన, 3లో ${d} పూర్తి. తెరవండి.`},
+  coachT:'ॐ నొక్కండి',coachS:'నేటి 3 పనులు, ఒక్క టచ్‌లో',gotit:'సరే',howMany:'ఎన్ని సార్లు జపించాలి?',times:'సార్లు',inf:'అనంతం',
+  opening:x=>x+' తెరుచుకుంటోంది',done:'పూర్తయింది ✓',chantGo:n=>'జపం మొదలైంది · '+n+' సార్లు 🙏',shared:'భక్తిని పంచుకున్నారు',allDone:'ఈ రోజు 3 పనులూ పూర్తి! 🔥',alarmT:'అలారం ఉదయం 6:15కి',alarmOff:'అలారం ఆఫ్',saved:'సేవ్ అయింది',close:'మూసివేయి',orbA:(d)=>`నేటి సాధన, 3లో ${d} పూర్తి. తెరవండి.`},
  hi:{name:'Hinglish',tag:'Har Din Bhakti Ke Sath',profile:'Profile aur settings',streak:'din ki streak',date:'Somvaar · 21 December',sunrise:'Suryoday',sunset:'Suryast',left:'Suryast mein 2 ghante 22 min',leftT:'2 ghante 22 min',leftL:'suryast tak',
-  up:'Agla tyohar',fest:'Makar Sankranti / Pongal',fdate:'Shukra, 15 January 2027',days:n=>n+' din baaki',features:'Sevayein',more:'Aur dekhein',
+  up:'Agla tyohar',fest:'Makar Sankranti / Pongal',fdate:'Shukra, 15 January 2027',days:n=>n+' din baaki',features:'Bhakti Sevayein',more:'Aur dekhein',
   svc:['Mantra','Bhajan & Aarti','Bhakti TV','Wallpaper','Ringtone','Bhakti Alarm','Face Reading','Palm Reading'],
   fav:'Aapke Pasandida',favSub:'Krishna ke liye',types:['Mantra','Wallpaper','Ringtone'],play:'Chalayein',pause:'Rokein',set:'Lagayein',
   horo:'Aaj Ka Rashiphal',horoSub:'Apni rashi chunein',today:'Aaj',zod:['Mesh','Vrishabh','Mithun','Kark','Singh','Kanya','Tula','Vrishchik','Dhanu','Makar','Kumbh','Meen'],
@@ -604,40 +656,47 @@ const I={
   lnum:'Lucky number',lcol:'Lucky rang',cols:['Laal','Safed','Hara','Chandi','Sunehra','Hara','Neela','Maroon','Peela','Kaala','Aasmani','Gulabi'],
   pop:'Lokpriya Mantra',views:'views',chant:'Jaap Karein',like:'Pasand',dl:'Download',share:'Share',saveA:'Save',
   practice:'Aaj ki Sadhana',tasks:['Aarti ka samay','108 Jap','Bhakti baantein'],taskSub:['Jai Ganesh Deva · Sunein','Om Krishnaya Vasudevaya','Divine status bhejein'],alarm:'Subah ka alarm lagayein',alarmOn:'Alarm · subah 6:15',alarmSub:'Neem Karoli Baba ke Divya Darshan',
-  coachT:'ॐ dabaayein',coachS:'Aaj ke 3 kaam aur alarm, ek tap mein',gotit:'Samajh gaya',howMany:'Kitni baar jaap karein?',times:'Baar',inf:'Anant',
+  coachT:'ॐ dabaayein',coachS:'Aaj ke 3 kaam, ek tap mein',gotit:'Samajh gaya',howMany:'Kitni baar jaap karein?',times:'Baar',inf:'Anant',
   opening:x=>x+' khul raha hai',done:'Ho gaya ✓',chantGo:n=>'Jaap shuru · '+n+' baar 🙏',shared:'Bhakti baant di',allDone:'Aaj ke 3 kaam poore! 🔥',alarmT:'Alarm subah 6:15 ka',alarmOff:'Alarm band',saved:'Save ho gaya',close:'Band karein',orbA:(d)=>`Aaj ki sadhana, 3 mein se ${d}. Kholein.`}};
 
+/* Text by its English wording. tr() returns it in the chosen language. */
+let CL='en';
+const X={te:{"Krishna": "కృష్ణుడు", "Radha": "రాధ", "Ganesha": "గణేశుడు", "Shiva": "శివుడు", "Ram": "రాముడు", "All": "అన్నీ", "Mantra": "మంత్రం", "Aarti": "ఆరతి", "Wallpaper": "వాల్‌పేపర్", "Ringtone": "రింగ్‌టోన్", "Krishna Gayatri": "కృష్ణ గాయత్రి", "Radha Krishna": "రాధా కృష్ణ", "Jai Ganesh Deva": "జై గణేశ దేవా", "Namah Shivaya": "నమః శివాయ", "Tu Hi Sahara": "తూ హీ సహారా", "Jai Shri Ram": "జై శ్రీ రామ్", "Jhula Krishna": "ఊయల కృష్ణుడు", "Om Namah Shivaya": "ఓం నమః శివాయ", "Shri Ram Jai Ram": "శ్రీ రామ్ జై రామ్", "Sita Ram": "సీతా రామ్", "Om Krishnaya Vasudevaya": "ఓం కృష్ణాయ వాసుదేవాయ", "Krishna Gayatri Mantra": "కృష్ణ గాయత్రి మంత్రం", "Ganesh Mantra": "గణేశ మంత్రం", "Murli Krishna": "మురళీ కృష్ణుడు", "Mahadev": "మహాదేవుడు", "Saraswati Vandana": "సరస్వతీ వందన", "Govind Bolo": "గోవింద్ బోలో", "Ram Bhakti Katha": "రామ భక్తి కథ", "Kailasa Temple, Ellora": "కైలాస ఆలయం, ఎల్లోరా", "Ganga Aarti, Varanasi": "గంగా ఆరతి, వారణాసి", "Puja Thali Vidhi": "పూజా పళ్లెం విధానం", "Makar Sankranti / Pongal": "మకర సంక్రాంతి / పొంగల్", "Vasant Panchami": "వసంత పంచమి", "Maha Shivaratri": "మహా శివరాత్రి", "Fri, 15 January 2027": "శుక్ర, 15 జనవరి 2027", "Thu, 11 February 2027": "గురు, 11 ఫిబ్రవరి 2027", "Sat, 6 March 2027": "శని, 6 మార్చి 2027", "Bhajan & Aarti": "భజన & ఆరతి", "Bhakti TV": "భక్తి టీవీ", "Wallpapers": "వాల్‌పేపర్లు", "Ringtones": "రింగ్‌టోన్లు", "Face Reading": "ముఖ పఠనం", "Palm Reading": "హస్త రేఖలు", "Listen, watch and know yourself": "వినండి, చూడండి, మీ గురించి తెలుసుకోండి", "Popular Mantra": "ప్రసిద్ధ మంత్రాలు", "Most chanted this week": "ఈ వారం ఎక్కువగా జపించినవి", "Keep your god close, all day": "రోజంతా మీ దైవం మీతోనే", "Morning and evening aarti": "ఉదయం, సాయంత్రం ఆరతి", "Hear a bhajan every time it rings": "ఫోన్ మోగిన ప్రతిసారీ భజన వినండి", "Kathas, darshan and puja vidhi": "కథలు, దర్శనం, పూజా విధానం", "Start chanting": "జపం చేయండి", "Set ringtone": "రింగ్‌టోన్ పెట్టండి", "Ringtone set": "రింగ్‌టోన్ పెట్టారు", "Set wallpaper": "వాల్‌పేపర్ పెట్టండి", "Wallpaper set": "వాల్‌పేపర్ పెట్టారు", "Watch now": "ఇప్పుడే చూడండి", "min": "నిమి", "Bhakti Alarm": "భక్తి అలారం", "Wake up to a mantra, every day": "ప్రతి రోజూ మంత్రంతో మేల్కొనండి", "Every day": "ప్రతి రోజు", "Alarm off": "అలారం ఆఫ్", "Wakes you with this mantra": "ఈ మంత్రంతో మేల్కొలుపు", "Edit": "మార్చండి", "Edit alarm": "అలారం మార్చండి", "S M T W T F S": "ఆ సో మం బు గు శు శ", "Today's reading": "నేటి ఫలితం", "Sunrise and sunset today": "నేటి సూర్యోదయం, సూర్యాస్తమయం", "{d}% of daylight has passed": "పగటి సమయంలో {d}% గడిచింది", "Back": "వెనుకకు", "Close": "మూసివేయి", "Done": "సరే", "Bhaktilok Premium": "భక్తిలోక్ ప్రీమియం", "Other Settings": "ఇతర సెట్టింగ్‌లు", "Your plan": "మీ ప్లాన్", "Premium active till {d}": "{d} వరకు ప్రీమియం", "Premium ends on {d}": "ప్రీమియం ముగింపు: {d}", "19 Jul, 12:50 AM": "19 జూలై, 12:50 AM", "App Language": "యాప్ భాష", "Choose favourite gods": "ఇష్ట దైవాలు", "{d} selected": "{d} ఎంచుకున్నారు", "Contact Us": "మమ్మల్ని సంప్రదించండి", "Privacy Policy": "గోప్యతా విధానం", "Terms & Conditions": "నిబంధనలు & షరతులు", "Cancel Subscription": "సబ్‌స్క్రిప్షన్ రద్దు", "Resume Subscription": "సబ్‌స్క్రిప్షన్ కొనసాగించండి", "Logout": "లాగ్ అవుట్", "You're logged out": "మీరు లాగ్ అవుట్ అయ్యారు", "Log in to see your plan": "మీ ప్లాన్ చూడటానికి లాగిన్ అవ్వండి", "Log in": "లాగిన్", "Bhakt Ji": "భక్త్ జీ", "Your home screen follows this list.": "హోమ్ స్క్రీన్‌లో ఇవే కనిపిస్తాయి.", "Plan": "ప్లాన్", "Status": "స్థితి", "Active": "యాక్టివ్", "Cancelled": "రద్దయింది", "Active till": "గడువు", "Ends on": "ముగింపు", "Cancel your subscription?": "సబ్‌స్క్రిప్షన్ రద్దు చేయాలా?", "You keep Premium until {d}. After that, it won't renew.": "{d} వరకు ప్రీమియం ఉంటుంది. ఆ తర్వాత రెన్యూ కాదు.", "Keep Premium": "ప్రీమియం ఉంచుకోండి", "Log out of Bhaktilok?": "భక్తిలోక్ నుండి లాగ్ అవుట్ అవ్వాలా?", "You can log in again with your mobile number.": "మీ మొబైల్ నంబర్‌తో మళ్లీ లాగిన్ అవ్వవచ్చు.", "Stay logged in": "లాగిన్‌లోనే ఉండండి", "Keep at least one god": "కనీసం ఒక దైవాన్ని ఉంచండి", "Subscription cancelled": "సబ్‌స్క్రిప్షన్ రద్దయింది", "Subscription resumed": "సబ్‌స్క్రిప్షన్ కొనసాగుతుంది", "Logged out": "లాగ్ అవుట్ అయ్యారు", "Logged in": "లాగిన్ అయ్యారు", "Choose language": "భాషను ఎంచుకోండి", "Language changed": "భాష మారింది"},
+hi:{"Krishna": "Krishna", "Radha": "Radha", "Ganesha": "Ganesh", "Shiva": "Shiv", "Ram": "Ram", "All": "Sabhi", "Mantra": "Mantra", "Aarti": "Aarti", "Wallpaper": "Wallpaper", "Ringtone": "Ringtone", "Krishna Gayatri": "Krishna Gayatri", "Radha Krishna": "Radha Krishna", "Jai Ganesh Deva": "Jai Ganesh Deva", "Namah Shivaya": "Namah Shivaya", "Tu Hi Sahara": "Tu Hi Sahara", "Jai Shri Ram": "Jai Shri Ram", "Jhula Krishna": "Jhula Krishna", "Om Namah Shivaya": "Om Namah Shivaya", "Shri Ram Jai Ram": "Shri Ram Jai Ram", "Sita Ram": "Sita Ram", "Om Krishnaya Vasudevaya": "Om Krishnaya Vasudevaya", "Krishna Gayatri Mantra": "Krishna Gayatri Mantra", "Ganesh Mantra": "Ganesh Mantra", "Murli Krishna": "Murli Krishna", "Mahadev": "Mahadev", "Saraswati Vandana": "Saraswati Vandana", "Govind Bolo": "Govind Bolo", "Ram Bhakti Katha": "Ram Bhakti Katha", "Kailasa Temple, Ellora": "Kailasa Mandir, Ellora", "Ganga Aarti, Varanasi": "Ganga Aarti, Varanasi", "Puja Thali Vidhi": "Puja Thali Vidhi", "Makar Sankranti / Pongal": "Makar Sankranti / Pongal", "Vasant Panchami": "Vasant Panchami", "Maha Shivaratri": "Maha Shivratri", "Fri, 15 January 2027": "Shukra, 15 January 2027", "Thu, 11 February 2027": "Guru, 11 February 2027", "Sat, 6 March 2027": "Shani, 6 March 2027", "Bhajan & Aarti": "Bhajan & Aarti", "Bhakti TV": "Bhakti TV", "Wallpapers": "Wallpaper", "Ringtones": "Ringtone", "Face Reading": "Face Reading", "Palm Reading": "Palm Reading", "Listen, watch and know yourself": "Sunein, dekhein, jaanein", "Popular Mantra": "Lokpriya Mantra", "Most chanted this week": "Is hafte sabse zyada jape gaye", "Keep your god close, all day": "Din bhar apne bhagwan ke saath", "Morning and evening aarti": "Subah aur shaam ki aarti", "Hear a bhajan every time it rings": "Har ring par bhajan sunein", "Kathas, darshan and puja vidhi": "Katha, darshan aur puja vidhi", "Start chanting": "Jaap karein", "Set ringtone": "Ringtone lagayein", "Ringtone set": "Ringtone lag gayi", "Set wallpaper": "Wallpaper lagayein", "Wallpaper set": "Wallpaper lag gaya", "Watch now": "Abhi dekhein", "min": "min", "Bhakti Alarm": "Bhakti Alarm", "Wake up to a mantra, every day": "Har din mantra ke saath jaagein", "Every day": "Har din", "Alarm off": "Alarm band", "Wakes you with this mantra": "Is mantra se jagayega", "Edit": "Badlein", "Edit alarm": "Alarm badlein", "S M T W T F S": "R S M B G S S", "Today's reading": "Aaj ka phal", "Sunrise and sunset today": "Aaj ka suryoday aur suryast", "{d}% of daylight has passed": "Din ka {d}% beet chuka hai", "Back": "Wapas", "Close": "Band karein", "Done": "Ho gaya", "Bhaktilok Premium": "Bhaktilok Premium", "Other Settings": "Anya Settings", "Your plan": "Aapka plan", "Premium active till {d}": "Premium {d} tak active", "Premium ends on {d}": "Premium {d} ko khatam hoga", "19 Jul, 12:50 AM": "19 July, 12:50 AM", "App Language": "App ki Bhasha", "Choose favourite gods": "Priya bhagwan", "{d} selected": "{d} chune gaye", "Contact Us": "Sampark Karein", "Privacy Policy": "Privacy Policy", "Terms & Conditions": "Niyam aur Shartein", "Cancel Subscription": "Subscription Radd Karein", "Resume Subscription": "Subscription Jaari Rakhein", "Logout": "Logout", "You're logged out": "Aap logout ho chuke hain", "Log in to see your plan": "Apna plan dekhne ke liye login karein", "Log in": "Login karein", "Bhakt Ji": "Bhakt Ji", "Your home screen follows this list.": "Home screen par yahi dikhenge.", "Plan": "Plan", "Status": "Status", "Active": "Active", "Cancelled": "Radd", "Active till": "Kab tak", "Ends on": "Khatam hoga", "Cancel your subscription?": "Subscription radd karein?", "You keep Premium until {d}. After that, it won't renew.": "Premium {d} tak rahega. Uske baad renew nahi hoga.", "Keep Premium": "Premium rakhein", "Log out of Bhaktilok?": "Bhaktilok se logout karein?", "You can log in again with your mobile number.": "Aap apne mobile number se phir login kar sakte hain.", "Stay logged in": "Login rahein", "Keep at least one god": "Kam se kam ek bhagwan rakhein", "Subscription cancelled": "Subscription radd ho gaya", "Subscription resumed": "Subscription jaari hai", "Logged out": "Logout ho gaya", "Logged in": "Login ho gaya", "Choose language": "Bhasha chunein", "Language changed": "Bhasha badal gayi"}};
+const tr=(s,d)=>{const v=CL==='en'?s:(X[CL][s]||s);return d==null?v:v.replace('{d}',d)};
+const LNAME={en:['English','English'],te:['తెలుగు','Telugu'],hi:['Hinglish','Hindi in English letters']};
+const favSub=n=>CL==='te'?(n>1?`మీ ${n} ఇష్ట దైవాల నుండి`:'మీ ఇష్ట దైవం నుండి'):CL==='hi'?`Aapke ${n} priya bhagwan se`:`From your ${n} favourite god${n>1?'s':''}`;
 const LUCK=[[9,'#D7372E'],[6,'#FFFFFF'],[5,'#3E9B5F'],[2,'#C9CDD3'],[1,'#E7B04A'],[5,'#3E9B5F'],[6,'#3B6FD1'],[9,'#7A1E1E'],[3,'#F2C230'],[8,'#2B2B2B'],[4,'#5AB4E5'],[7,'#E88AB0']];
 const SVC=[['mala','#FDE3CC','#B8440A'],['music','#FBE0E3','#B0344A'],['tv','#EDE3FA','#6A3FB2'],['image','#DDF1E7','#2F7D5B'],['bell','#E1EEFB','#2E67AE'],['alarm','#FFF1CC','#9A6A00'],['face','#F7E1F1','#94357A'],['hand','#FCE7D9','#A4521C']];
 /* Today's Bhakti: the hero (Evening Aarti) follows the time of day; each tile carries a live hint */
 const FG=[['Bhajan & Aarti','fi-bhajan.png','linear-gradient(145deg,#EE5A3A,#C2375E)','#C2375E'],['Bhakti TV','fi-tv.png','linear-gradient(145deg,#9C3AA6,#DB5698)','#9C3AA6'],['Wallpapers','fi-wall.png','linear-gradient(145deg,#33AE72,#15583A)','#15583A'],['Ringtones','fi-ring.png','linear-gradient(145deg,#7B4FE2,#46A0EA)','#5B6FE6'],['Face Reading','fi-face.png','linear-gradient(145deg,#2468E6,#0E2C64)','#0E2C64'],['Palm Reading','fi-palm.png','linear-gradient(145deg,#F6C816,#E8621A)','#E8621A']];
 const TB=[['Mantras','fi-mantra.png','Chant 108 · 3 min','focusjap'],['Wallpapers','fi-wall.png','New: Krishna','toast:Opening Wallpapers'],['Bhakti Alarm','fi-alarm.png','','alarm'],['Palm Reading','fi-palm.png','Free reading','toast:Opening Palm Reading'],['Face Reading','fi-face.png','Scan in 30 sec','toast:Opening Face Reading']];
-const FAV=[['ish1','mala','Krishna Gayatri Mantra','ph-krishna.jpg','play','82% 50%'],['w2','image','Krishna','ph-jhula.jpg','set','40% 50%'],['r1','bell','Tu Hi Sahara','ph-sahara.jpg','play','43% 50%']];
+const FAV=[['ish1','mala','Krishna Gayatri Mantra','krishna-flute.jpg','play','82% 50%'],['w2','image','Krishna','ish-krishna-swing.jpg','set','40% 50%'],['r1','bell','Tu Hi Sahara','rk-ringtone.jpg','play','43% 50%']];
 const PM=[['m1','Sita Ram','ph-ram.jpg','50% 50%','0:17','5.1k','56k'],['m2','Om Krishnaya Vasudevaya','ph-murli.jpg','70% 40%','0:30','3.1k','25.8k'],['m3','Krishna Gayatri Mantra','ph-kmantra.jpg','50% 40%','0:30','2.3k','15.0k'],['m4','Ganesh Mantra','ph-ganesha.jpg','50% 30%','0:20','1.8k','9.6k']];
-const TRACK={ish1:{t:'Krishna Gayatri Mantra',img:'ph-krishna.jpg',dur:30},r1:{t:'Tu Hi Sahara',img:'ph-sahara.jpg',dur:30},aarti:{t:'Jai Ganesh Deva',img:'ph-ganesha.jpg',dur:40}};
+const TRACK={ish1:{t:'Krishna Gayatri Mantra',img:'krishna-flute.jpg',dur:30},r1:{t:'Tu Hi Sahara',img:'rk-ringtone.jpg',dur:30},aarti:{t:'Jai Ganesh Deva',img:'ph-ganesha.jpg',dur:40}};
 PM.forEach(m=>TRACK[m[0]]={t:m[1],img:m[2],dur:+m[4].split(':')[1]+60*+m[4].split(':')[0]});
 
 /* Your Favourites: the user's 5 favourite gods, across mantras, aarti, wallpapers and ringtones */
-
-const GODS=[['Krishna','god-krishna.jpg',''],['Radha','god-radha.jpg',''],['Ganesha','god-ganesha.jpg',''],['Shiva','god-shiva.jpg',''],['Ram','god-ram.jpg','']];
+const GODS=[['Krishna','d-krishna.jpg',''],['Radha','d-radha.jpg',''],['Ganesha','god-ganesha.jpg',''],['Shiva','th-shiva.jpg','object-position:75% 40%'],['Ram','god-ram.jpg','']];
 const CAT={Mantra:['#B8440A','mala','linear-gradient(160deg,#FFF1E2,#FFD4AC)'],Aarti:['#B0344A','diya','linear-gradient(160deg,#FFEDEE,#F7C3CB)'],Wallpaper:['#2F7D5B','image','linear-gradient(160deg,#E9F6EE,#BFE4CD)'],Ringtone:['#6A3FB2','bell','linear-gradient(160deg,#F2EDFD,#D6C8F6)']};
-const FV=[['ish1','Krishna','Mantra','Krishna Gayatri','ph-krishna.jpg','object-position:50% 25%','play'],['w3','Radha','Wallpaper','Radha Krishna','ph-radhakrishna.jpg','object-position:55% 20%','set'],['aarti','Ganesha','Aarti','Jai Ganesh Deva','ph-ganesha.jpg','object-position:50% 40%','play'],['shm','Shiva','Mantra','Namah Shivaya','ph-shiva.jpg','object-position:55% 35%','play'],['r1','Krishna','Ringtone','Tu Hi Sahara','ph-sahara.jpg','object-position:50% 45%','play'],['rmm','Ram','Mantra','Jai Shri Ram','ph-ram.jpg','object-position:50% 20%','play'],['w2','Krishna','Wallpaper','Jhula Krishna','ph-jhula.jpg','object-position:48% 50%','set']];
-TRACK.shm={t:'Om Namah Shivaya',img:'ph-shiva.jpg',dur:30};TRACK.rmm={t:'Shri Ram Jai Ram',img:'ph-ram.jpg',dur:30};
+const FV=[['ish1','Krishna','Mantra','Krishna Gayatri','krishna-flute.jpg','object-position:70% 50%','play'],['w3','Radha','Wallpaper','Radha Krishna','ph-radhakrishna.jpg','object-position:55% 20%','set'],['aarti','Ganesha','Aarti','Jai Ganesh Deva','ph-ganesha.jpg','object-position:50% 40%','play'],['shm','Shiva','Mantra','Namah Shivaya','fb-shivaratri.jpg','object-position:0% 50%','play'],['r1','Krishna','Ringtone','Tu Hi Sahara','rk-ringtone.jpg','object-position:43% 50%','play'],['rmm','Ram','Mantra','Jai Shri Ram','ph-ram.jpg','object-position:50% 20%','play'],['w2','Krishna','Wallpaper','Jhula Krishna','ish-krishna-swing.jpg','object-position:40% 50%','set']];
+TRACK.shm={t:'Om Namah Shivaya',img:'fb-shivaratri.jpg',dur:30};TRACK.rmm={t:'Shri Ram Jai Ram',img:'ph-ram.jpg',dur:30};
 const S=new Map();
 const A=p=>'assets/'+p;
 /* Tap-Om hint: shown once, on one phone only, hides itself after 6 s and never returns once seen */
 let hintUsed=false;
 function hintOK(){if(hintUsed)return false;hintUsed=true;return true}
 function hintDone(){try{localStorage.setItem('bl-hint','1')}catch(e){}}
-function init(ph){return{lang:ph.dataset.lang||'en',steps:[0,0,0],streak:6,target:108,rashi:0,alarm:false,play:null,sheet:null,set:{},liked:{},saved:{},toast:null,quick:false,hint:hintOK(),fi:0}}
+function savedLang(){try{const l=localStorage.getItem('bl-lang');return LANGS.includes(l)?l:null}catch(e){return null}}
+function init(ph){return{lang:savedLang()||ph.dataset.lang||'en',steps:[0,0,0],streak:6,target:108,rashi:0,alarm:false,play:null,sheet:null,set:{},liked:{},saved:{},nog:{},page:null,ended:false,out:false,toast:null,quick:false,hint:hintOK(),fi:0}}
 
 /* sun banner: an original illustrated scene, sun placed at 3:36 PM between sunrise 6:36 and sunset 5:58 */
 function sunBanner(T,st){
   const t=(15*60+36-(6*60+36))/((17*60+58)-(6*60+36)),pc=(t*100).toFixed(1),anim=st.sunSeen?'':' anim';st.sunSeen=1;
   let r='';for(let i=0;i<8;i++)r+=`<path d="M12 1.6V4.4" transform="rotate(${i*45} 12 12)"/>`;
-  return `<section class="tsun${anim}" aria-label="Sunrise and sunset today"><div class="ts-dt">${T.date.replace(' · ',', ')}</div>
+  return `<section class="tsun${anim}" aria-label="${tr('Sunrise and sunset today')}"><div class="ts-dt">${T.date.replace(' · ',', ')}</div>
    <div><div class="ts-row"><div><span class="ts-ic">${ic('sunrise',22,1.8)}</span><span><small>${T.sunrise}</small><b>6:36 AM</b></span></div><div class="r"><span><small>${T.sunset}</small><b>5:58 PM</b></span><span class="ts-ic">${ic('sunset',22,1.8)}</span></div></div>
-   <div class="ts-bar" role="img" aria-label="${Math.round(t*100)}% of daylight has passed"><i style="--p:${pc}%"></i><span class="ts-sun" style="--p:${pc}%"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><defs><radialGradient id="tsg" cx=".4" cy=".35"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".55" stop-color="#FFC14D"/><stop offset="1" stop-color="#F36B12"/></radialGradient></defs><g class="ts-rays" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round">${r}</g><circle cx="12" cy="12" r="5.6" fill="url(#tsg)"/></svg></span></div></div></section>`}
+   <div class="ts-bar" role="img" aria-label="${tr('{d}% of daylight has passed',Math.round(t*100))}"><i style="--p:${pc}%"></i><span class="ts-sun" style="--p:${pc}%"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><defs><radialGradient id="tsg" cx=".4" cy=".35"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".55" stop-color="#FFC14D"/><stop offset="1" stop-color="#F36B12"/></radialGradient></defs><g class="ts-rays" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round">${r}</g><circle cx="12" cy="12" r="5.6" fill="url(#tsg)"/></svg></span></div></div></section>`}
 function oldSunBanner(T){
   const t=(15*60+36-(6*60+36))/((17*60+58)-(6*60+36));
   const P0=[34,116],P1=[176,10],P2=[319,116],q=(a,b,c)=>(1-t)*(1-t)*a+2*(1-t)*t*b+t*t*c;
@@ -706,8 +765,8 @@ const SHIVA=`<svg viewBox="0 0 160 132" preserveAspectRatio="xMidYMid slice" ari
 </svg>`;
 const FESTS=[
  {n:'Makar Sankranti / Pongal',d:'Fri, 15 January 2027',left:25,img:'fb-pongal.jpg',alt:'Pongal pot boiling over with sugarcane, marigolds and kolam at sunrise',w:'100%',pos:'72% 55%',bg:'#6E2F0A',shade:'linear-gradient(90deg,rgba(92,38,6,.9) 0%,rgba(92,38,6,.62) 44%,rgba(92,38,6,0) 74%)'},
- {n:'Vasant Panchami',d:'Thu, 11 February 2027',left:52,img:'ph-saraswati.jpg',alt:'Goddess Saraswati with her veena and marigold garlands',w:'50%',pos:'50% 38%',bg:'linear-gradient(180deg,#F0662A,#F2852A)',shade:'linear-gradient(90deg,rgba(150,50,0,.22),rgba(150,50,0,0) 60%)'},
- {n:'Maha Shivaratri',d:'Sat, 6 March 2027',left:75,img:'ph-shiva.jpg',alt:'White statue of Lord Shiva in meditation',w:'56%',pos:'55% 30%',bg:'linear-gradient(180deg,#A3180F,#B3220F)',shade:''}];
+ {n:'Vasant Panchami',d:'Thu, 11 February 2027',left:52,img:'fb-saraswati.jpg',alt:'Goddess Saraswati with her veena and marigold garlands',w:'50%',pos:'50% 36%',bg:'linear-gradient(180deg,#F0662A,#F2852A)',shade:'linear-gradient(90deg,rgba(150,50,0,.22),rgba(150,50,0,0) 60%)'},
+ {n:'Maha Shivaratri',d:'Sat, 6 March 2027',left:75,img:'fb-shivaratri.jpg',alt:'Lord Shiva in meditation with trishul and damaru',w:'56%',pos:'0% 50%',bg:'linear-gradient(180deg,#A3180F,#B3220F)',shade:''}];
 setInterval(()=>{document.querySelectorAll('.fcar').forEach(fc=>{if(fc.matches(':hover'))return;const step=fc.clientWidth-20,i=Math.round(fc.scrollLeft/step);fc.scrollTo({left:((i+1)%FESTS.length)*step,behavior:'smooth'})})},4000);
 
 function orbRing(done){const C=2*Math.PI*34;
@@ -717,24 +776,24 @@ function homeHTML(st){
   const T=I[st.lang];
   return `
   <div class="hd"><div class="brand">${logo(38)}<div><div class="bn">Bhaktilok</div><div class="bt">${T.tag}</div></div></div>
-   <div class="acts"><button class="stk" data-act="toast:${st.streak} ${T.streak}" aria-label="${st.streak} ${T.streak}"><span class="fl"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><defs><linearGradient id="fo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#D81E10"/><stop offset=".55" stop-color="#F25C0F"/><stop offset="1" stop-color="#FF9A1F"/></linearGradient><linearGradient id="fm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F7731A"/><stop offset="1" stop-color="#FFC233"/></linearGradient></defs><path d="M12 22.5c-4.4 0-7.3-2.9-7.3-6.8 0-4.1 3.4-6.3 4.4-11.2 2.9 1.8 4.8 4.5 5.1 7.4 1.1-.8 1.9-2.1 2.1-3.5 1.9 1.9 3 4.5 3 7.3 0 3.9-2.9 6.8-7.3 6.8z" fill="url(#fo)"/><path d="M12 22.5c-2.9 0-4.8-1.9-4.8-4.5 0-2.8 2.3-4.2 3.3-7.4 1.8 1.3 3 3.2 3.2 5.1.7-.5 1.2-1.3 1.4-2.2 1.2 1.3 1.8 2.9 1.8 4.5 0 2.6-1.9 4.5-4.9 4.5z" fill="url(#fm)"/><path d="M12 22.5c-1.5 0-2.5-1-2.5-2.3 0-1.5 1.2-2.3 2.5-4 1.3 1.7 2.5 2.5 2.5 4 0 1.3-1 2.3-2.5 2.3z" fill="#FFF1A8"/></svg></span><b>${st.streak}</b></button><button class="pfb" data-act="toast:${T.profile}" aria-label="${T.profile}">${ic('user',19,2.1)}</button></div></div>
+   <div class="acts"><button class="stk" data-act="toast:${st.streak} ${T.streak}" aria-label="${st.streak} ${T.streak}"><span class="fl"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><defs><linearGradient id="fo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#D81E10"/><stop offset=".55" stop-color="#F25C0F"/><stop offset="1" stop-color="#FF9A1F"/></linearGradient><linearGradient id="fm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F7731A"/><stop offset="1" stop-color="#FFC233"/></linearGradient></defs><path d="M12 22.5c-4.4 0-7.3-2.9-7.3-6.8 0-4.1 3.4-6.3 4.4-11.2 2.9 1.8 4.8 4.5 5.1 7.4 1.1-.8 1.9-2.1 2.1-3.5 1.9 1.9 3 4.5 3 7.3 0 3.9-2.9 6.8-7.3 6.8z" fill="url(#fo)"/><path d="M12 22.5c-2.9 0-4.8-1.9-4.8-4.5 0-2.8 2.3-4.2 3.3-7.4 1.8 1.3 3 3.2 3.2 5.1.7-.5 1.2-1.3 1.4-2.2 1.2 1.3 1.8 2.9 1.8 4.5 0 2.6-1.9 4.5-4.9 4.5z" fill="url(#fm)"/><path d="M12 22.5c-1.5 0-2.5-1-2.5-2.3 0-1.5 1.2-2.3 2.5-4 1.3 1.7 2.5 2.5 2.5 4 0 1.3-1 2.3-2.5 2.3z" fill="#FFF1A8"/></svg></span><b>${st.streak}</b></button><button class="pfb" data-act="page:profile" aria-label="${T.profile}">${ic('user',19,2.1)}</button></div></div>
 
-  <div class="blk" style="padding-top:8px"><div class="fcar" data-keep="fest">${FESTS.map(f=>`<button class="fb" style="background:${f.bg}" data-act="toast:${T.opening(f.n)}"><img src="${A(f.img)}" alt="${f.alt}" style="width:${f.w};object-position:${f.pos}${f.w==='100%'?';-webkit-mask-image:none;mask-image:none':''}">${f.shade?`<span class="fb-sh" style="background:${f.shade}"></span>`:''}<span class="fb-tx"><small>${T.up}</small><b>${f.n}</b><span class="fd">${f.d}</span><span class="pill">${T.days(f.left)}${ic('chevR',14)}</span></span></button>`).join('')}</div><div class="fdots" aria-hidden="true">${FESTS.map((f,i)=>`<span class="${i===st.fi?'on':''}"></span>`).join('')}</div></div>
+  <div class="blk" style="padding-top:8px"><div class="fcar" data-keep="fest">${FESTS.map(f=>`<button class="fb" style="background:${f.bg}" data-act="toast:${T.opening(tr(f.n))}"><img src="${A(f.img)}" alt="${f.alt}" style="width:${f.w};object-position:${f.pos}${f.w==='100%'?';-webkit-mask-image:none;mask-image:none':''}">${f.shade?`<span class="fb-sh" style="background:${f.shade}"></span>`:''}<span class="fb-tx"><small>${T.up}</small><b>${tr(f.n)}</b><span class="fd">${tr(f.d)}</span><span class="pill">${T.days(f.left)}${ic('chevR',14)}</span></span></button>`).join('')}</div><div class="fdots" aria-hidden="true">${FESTS.map((f,i)=>`<span class="${i===st.fi?'on':''}"></span>`).join('')}</div></div>
 
   <div style="padding-top:20px">${sunBanner(T,st)}</div>
 
-  <div class="blk"><div class="bh"><h3>${T.features}<small>Listen, watch and know yourself</small></h3><button class="lk" data-act="toast:${T.opening(T.features)}" aria-label="View more services">${T.more} ${ic('chevR',14)}</button></div>
-   <div class="fg">${FG.map(f=>`<button class="fgi" data-act="toast:${T.opening(f[0])}"><span class="fgt" style="background:${f[2]};--g:${f[3]}"><img src="${A(f[1])}" alt=""></span>${f[0].replace('&','&amp;')}</button>`).join('')}</div></div>
+  <div class="blk"><div class="bh"><h3>${T.features}<small>${tr('Listen, watch and know yourself')}</small></h3><button class="lk" data-act="toast:${T.opening(T.features)}" aria-label="${T.more}">${T.more} ${ic('chevR',14)}</button></div>
+   <div class="fg">${FG.map(f=>`<button class="fgi" data-act="toast:${T.opening(tr(f[0]))}"><span class="fgt" style="background:${f[2]};--g:${f[3]}"><img src="${A(f[1])}" alt=""></span>${tr(f[0]).replace('&','&amp;')}</button>`).join('')}</div></div>
   <!--OLD-TB
    ${(()=>{const on=st.play&&st.play.id==='aarti'&&st.play.running;return `<div class="tb-hero"><span class="tb-ic big"><img src="${A('fi-bhajan.png')}" alt=""></span><span class="tb-tx"><small>Before sunset · 5:58 PM</small><b>Evening Aarti</b><span>Jai Ganesh Deva · 4 min</span></span><button class="tb-play" data-act="play:aarti" aria-label="${on?T.pause:T.play} Evening Aarti">${ic(on?'pause':'play',22)}</button></div>`})()}
    <div class="tb-grid">${TB.map(f=>{const al=f[0]==='Bhakti Alarm',hint=al?(st.alarm?'6:15 AM set ✓':'Set for 6:15 AM'):f[2];return `<button class="tb" data-act="${f[3]}"><span class="tb-ic"><img src="${A(f[1])}" alt=""></span><span class="tb-tx"><b>${f[0]}</b><small class="${al&&st.alarm?'ok':''}">${hint}</small></span></button>`}).join('')}<button class="tb more" data-act="toast:${T.opening(T.features)}" aria-label="View more features"><span class="tb-ic plus">+2</span><span class="tb-tx"><b>${T.more}</b><small>All 8 services</small></span></button></div></div>
   OLD-TB-->
 
-  <div class="blk"><div class="bh" style="align-items:flex-start"><h3>${T.fav}<small>${T.favSub}</small></h3><button class="lk" data-act="toast:${T.opening(T.fav)}">${T.more} ${ic('chevR',14)}</button></div>
-   <div class="gods" data-keep="fgods">${[['all','']].concat(GODS).map(g=>{const k=g[0],on=(st.fg||'all')===k;return `<button class="gd ${on?'on':''}" data-act="fgod:${k}" aria-pressed="${on}"><span class="av">${k==='all'?ic('lotus',26):`<img src="${A(g[1])}" alt="" style="${g[2]}">`}</span>${k==='all'?'All':k}</button>`}).join('')}</div>
-   <div class="ucs" data-keep="fv">${FV.filter(x=>(st.fg||'all')==='all'||x[1]===st.fg).map(x=>{const on=st.play&&st.play.id===x[0]&&st.play.running,c=CAT[x[2]];
-     const act=x[6]==='set'?`<button class="uc-act set ${st.set[x[0]]?'ok':''}" data-act="setx:${x[0]}" aria-label="${T.set} ${x[3]}">${st.set[x[0]]?ic('check',15,2.4):''}${T.set}</button>`:`<button class="uc-act ${on?'on':''}" data-act="play:${x[0]}" aria-label="${on?T.pause:T.play} ${x[3]}">${ic(on?'pause':'play',18)}</button>`,meta=x[6]==='set'?ic('image',13,2)+'HD':ic('music',13,2)+(TRACK[x[0]]?fmt(TRACK[x[0]].dur):'');
-     return `<div class="uc ${on?'playing':''}"><div class="uc-img"><img src="${A(x[4])}" alt="${x[3]}" style="${x[5]}"><span class="uc-chip" style="color:${c[0]}">${ic(c[1],12,2.2)}${x[2]}</span><span class="uc-meta">${meta}</span>${act}</div><b>${x[3]}</b></div>`}).join('')}</div>
+  <div class="blk"><div class="bh" style="align-items:flex-start"><h3>${T.fav}<small>${favSub(myGods(st).length)}</small></h3><button class="lk" data-act="toast:${T.opening(T.fav)}">${T.more} ${ic('chevR',14)}</button></div>
+   <div class="gods" data-keep="fgods">${[['all','']].concat(myGods(st)).map(g=>{const k=g[0],on=(st.fg||'all')===k;return `<button class="gd ${on?'on':''}" data-act="fgod:${k}" aria-pressed="${on}"><span class="av">${k==='all'?ic('lotus',26):`<img src="${A(g[1])}" alt="" style="${g[2]}">`}</span>${k==='all'?tr('All'):tr(k)}</button>`}).join('')}</div>
+   <div class="ucs" data-keep="fv">${FV.filter(x=>(st.fg||'all')==='all'?!st.nog[x[1]]:x[1]===st.fg).map(x=>{const on=st.play&&st.play.id===x[0]&&st.play.running,c=CAT[x[2]];
+     const act=x[6]==='set'?`<button class="uc-act set ${st.set[x[0]]?'ok':''}" data-act="setx:${x[0]}" aria-label="${T.set} ${tr(x[3])}">${st.set[x[0]]?ic('check',15,2.4):''}${T.set}</button>`:`<button class="uc-act ${on?'on':''}" data-act="play:${x[0]}" aria-label="${on?T.pause:T.play} ${tr(x[3])}">${ic(on?'pause':'play',18)}</button>`,meta=x[6]==='set'?ic('image',13,2)+'HD':ic('music',13,2)+(TRACK[x[0]]?fmt(TRACK[x[0]].dur):'');
+     return `<div class="uc ${on?'playing':''}"><div class="uc-img"><img src="${A(x[4])}" alt="${tr(x[3])}" style="${x[5]}"><span class="uc-chip" style="color:${c[0]}">${ic(c[1],12,2.2)}${tr(x[2])}</span><span class="uc-meta">${meta}</span>${act}</div><b>${tr(x[3])}</b></div>`}).join('')}</div>
    <!--OLDFAV<div class="shelf ishs" data-keep="fav">${FAV.map((x,k)=>{const on=st.play&&st.play.id===x[0]&&st.play.running;
      const btn=x[4]==='set'?`<button class="ia ${st.set[x[0]]?'ok':''}" data-act="setx:${x[0]}">${st.set[x[0]]?ic('check',16):''}${T.set}</button>`:`<button class="ia ${on?'on':''}" data-act="play:${x[0]}">${ic(on?'pause':'play',16)}${on?T.pause:T.play}</button>`;
      return `<div class="door"><div class="dimg"><img src="${A(x[3])}" alt="${x[2]}" style="object-position:${x[5]}"></div><span class="med">${ic(x[1],18)}</span><div class="dplate"><small>${T.types[k]}</small><b>${x[2]}</b>${btn}</div></div>`}).join('')}</div>OLDFAV--></div>
@@ -755,7 +814,7 @@ function orbHTML(st){
 
 function miniHTML(st){
   if(!st.play||FEEDID[st.play.id])return '';const t=TRACK[st.play.id],T=I[st.lang];
-  return `<div class="mini"><img src="${A(t.img)}" alt=""><div style="min-width:0"><b>${t.t}</b><small data-time>${fmt(el(st.play))} / ${fmt(t.dur)}</small></div><button class="pb" data-act="play:${st.play.id}" aria-label="${st.play.running?T.pause:T.play}">${ic(st.play.running?'pause':'play',22)}</button><button class="pb" data-act="stop" aria-label="${T.close}" style="color:var(--ink2)">${ic('close',20)}</button><span class="pg" data-prog style="width:${Math.min(100,el(st.play)/t.dur*100)}%"></span></div>`}
+  return `<div class="mini"><img src="${A(t.img)}" alt=""><div style="min-width:0"><b>${tr(t.t)}</b><small data-time>${fmt(el(st.play))} / ${fmt(t.dur)}</small></div><button class="pb" data-act="play:${st.play.id}" aria-label="${st.play.running?T.pause:T.play}">${ic(st.play.running?'pause':'play',22)}</button><button class="pb" data-act="stop" aria-label="${T.close}" style="color:var(--ink2)">${ic('close',20)}</button><span class="pg" data-prog style="width:${Math.min(100,el(st.play)/t.dur*100)}%"></span></div>`}
 const el=p=>p.acc+(p.running?(Date.now()-p.t0)/1000:0);
 const fmt=s=>{s=Math.floor(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 
@@ -774,18 +833,18 @@ const pad2=n=>String(n).padStart(2,'0');
 function feedPost(f,T,st){const n=f.it.length,id='fp-'+f.k,lk=st.liked[id];
  const slide=x=>{const on=st.play&&st.play.id===x[0]&&st.play.running,cur=st.play&&st.play.id===x[0]&&TRACK[x[0]];
   const done=st.set[x[0]],setB=(lbl,ok)=>`<button class="fp-act pill ${done?'ok':''}" data-act="setx:${x[0]}">${done?ic('check',16,2.4)+ok:lbl}</button>`,
-   mid=f.a==='watch'?`<button class="fp-mid" data-act="toast:${T.opening(x[1])}" aria-label="${T.play} ${x[1]}">${ic('play',24)}</button>`:`<button class="fp-mid ${on?'on':''}" data-act="play:${x[0]}" aria-label="${on?T.pause:T.play} ${x[1]}">${ic(on?'pause':'play',24)}</button>`,
-   cta={pm:`<button class="fp-act pill" data-act="chantfor:${x[0]}">Start chanting</button>`,bh:'',rt:setB('Set ringtone','Ringtone set'),tv:`<button class="fp-act pill" data-act="toast:${T.opening(x[1])}">Watch now</button>`}[f.k],
-   b=f.k==='wall'?setB('Set wallpaper','Wallpaper set'):cta+mid;
-  return `<div class="fp-s" data-t="${x[1]}" data-m="${x[4]}"><img src="${A(x[2])}" alt="${x[1]}" style="${x[3]}" loading="lazy"><span class="fp-ct" style="display:inline-flex;align-items:center;gap:5px">${ic('eye',15)}${FVW[f.k]} views</span><div class="fp-ov"><b>${x[1]}</b><span>${f.a==='set'?ic('image',13):ic(f.a==='watch'?'tv':'music',13)}${cur?`<span data-time style="display:inline;margin:0">${fmt(el(st.play))} / ${fmt(cur.dur)}</span>`:x[4]}</span></div>${b}${cur?`<span class="fp-pg"><i data-prog style="width:${Math.min(100,el(st.play)/cur.dur*100)}%"></i></span>`:''}</div>`};
- return `<div class="blk"><div class="bh"><h3>${f.t}<small>${f.s}</small></h3><button class="lk" data-act="toast:${T.opening(f.t)}">${T.more} ${ic('chevR',14)}</button></div>
+   mid=f.a==='watch'?`<button class="fp-mid" data-act="toast:${T.opening(tr(x[1]))}" aria-label="${T.play} ${tr(x[1])}">${ic('play',24)}</button>`:`<button class="fp-mid ${on?'on':''}" data-act="play:${x[0]}" aria-label="${on?T.pause:T.play} ${tr(x[1])}">${ic(on?'pause':'play',24)}</button>`,
+   cta={pm:`<button class="fp-act pill" data-act="chantfor:${x[0]}">${tr('Start chanting')}</button>`,bh:'',rt:setB(tr('Set ringtone'),tr('Ringtone set')),tv:`<button class="fp-act pill" data-act="toast:${T.opening(tr(x[1]))}">${tr('Watch now')}</button>`}[f.k],
+   b=f.k==='wall'?setB(tr('Set wallpaper'),tr('Wallpaper set')):cta+mid;
+  return `<div class="fp-s" data-t="${x[1]}" data-m="${x[4]}"><img src="${A(x[2])}" alt="${tr(x[1])}" style="${x[3]}" loading="lazy"><span class="fp-ct" style="display:inline-flex;align-items:center;gap:5px">${ic('eye',15)}${FVW[f.k]} ${T.views}</span><div class="fp-ov"><b>${tr(x[1])}</b><span>${f.a==='set'?ic('image',13):ic(f.a==='watch'?'tv':'music',13)}${cur?`<span data-time style="display:inline;margin:0">${fmt(el(st.play))} / ${fmt(cur.dur)}</span>`:x[4].replace('min',tr('min'))}</span></div>${b}${cur?`<span class="fp-pg"><i data-prog style="width:${Math.min(100,el(st.play)/cur.dur*100)}%"></i></span>`:''}</div>`};
+ return `<div class="blk"><div class="bh"><h3>${tr(f.t)}<small>${tr(f.s)}</small></h3><button class="lk" data-act="toast:${T.opening(tr(f.t))}">${T.more} ${ic('chevR',14)}</button></div>
   <article class="fp"><div class="fp-m"><div class="fp-track" data-keep="${id}" data-n="${n}">${slide(f.it[0])}</div></div>
-  <div class="fp-bar"><button class="fp-ib ${lk?'on':''}" data-act="like:${id}" aria-pressed="${!!lk}" aria-label="${T.like}">${ic(lk?'heartF':'heart',27,1.9)}<span>${f.lk}</span></button><button class="fp-ib" data-act="toast:${T.share} · ${f.t}" aria-label="${T.share}">${ic('send',26,1.9)}<span>${f.sh}</span></button><button class="fp-ib" data-act="toast:${T.dl} · ${f.t}" aria-label="${T.dl}">${ic('download',26,1.9)}</button><button class="fp-ib sv ${st.saved[id]?'on':''}" data-act="save:${id}" aria-pressed="${!!st.saved[id]}" aria-label="${T.saveA} ${f.t}">${ic(st.saved[id]?'bookmarkF':'bookmark',26,1.9)}</button></div></article></div>`}
+  <div class="fp-bar"><button class="fp-ib ${lk?'on':''}" data-act="like:${id}" aria-pressed="${!!lk}" aria-label="${T.like}">${ic(lk?'heartF':'heart',27,1.9)}<span>${f.lk}</span></button><button class="fp-ib" data-act="toast:${T.share} · ${tr(f.t)}" aria-label="${T.share}">${ic('send',26,1.9)}<span>${f.sh}</span></button><button class="fp-ib" data-act="toast:${T.dl} · ${tr(f.t)}" aria-label="${T.dl}">${ic('download',26,1.9)}</button><button class="fp-ib sv ${st.saved[id]?'on':''}" data-act="save:${id}" aria-pressed="${!!st.saved[id]}" aria-label="${T.saveA} ${tr(f.t)}">${ic(st.saved[id]?'bookmarkF':'bookmark',26,1.9)}</button></div></article></div>`}
 function alarmCard(T,st){const on=st.alarm;
- return `<div class="blk"><div class="bh"><h3>Bhakti Alarm<small>Wake up to a mantra, every day</small></h3><button class="lk" data-act="toast:${T.opening('Bhakti Alarm')}">${T.more} ${ic('chevR',14)}</button></div>
-  <div class="al-c ${on?'on':''}"><div class="al-top"><div class="al-t"><small>${on?'Every day':'Alarm off'}</small><b>6:15<i>AM</i></b></div><button class="al-sw" role="switch" aria-checked="${on}" aria-label="Bhakti Alarm" data-act="alarm"><i></i></button></div>
-  <div class="al-days">${['S','M','T','W','T','F','S'].map(d=>`<span>${d}</span>`).join('')}</div>
-  <div class="al-ft"><img class="al-img" src="${A('god-shiva.jpg')}" alt=""><div class="al-m"><b>Om Namah Shivaya</b><small>Wakes you with this mantra</small></div><button class="al-ed" data-act="toast:Edit alarm" aria-label="Edit alarm">${ic('edit',15)}Edit</button></div></div></div>`}
+ return `<div class="blk"><div class="bh"><h3>${tr('Bhakti Alarm')}<small>${tr('Wake up to a mantra, every day')}</small></h3><button class="lk" data-act="toast:${T.opening(tr('Bhakti Alarm'))}">${T.more} ${ic('chevR',14)}</button></div>
+  <div class="al-c ${on?'on':''}"><div class="al-top"><div class="al-t"><small>${tr(on?'Every day':'Alarm off')}</small><b>6:15<i>AM</i></b></div><button class="al-sw" role="switch" aria-checked="${on}" aria-label="${tr('Bhakti Alarm')}" data-act="alarm"><i></i></button></div>
+  <div class="al-days">${tr('S M T W T F S').split(' ').map(d=>`<span>${d}</span>`).join('')}</div>
+  <div class="al-ft"><img class="al-img" src="${A('god-shiva.jpg')}" alt=""><div class="al-m"><b>${tr('Om Namah Shivaya')}</b><small>${tr('Wakes you with this mantra')}</small></div><button class="al-ed" data-act="toast:${tr('Edit alarm')}" aria-label="${tr('Edit alarm')}">${ic('edit',15)}${tr('Edit')}</button></div></div></div>`}
 function fpSync(t){const i=Math.max(0,Math.round(t.scrollLeft/t.clientWidth)),a=t.closest('.fp');a.querySelector('[data-ct]').textContent=pad2(i+1)+' / '+pad2(+t.dataset.n);a.querySelectorAll('.fp-dots i').forEach((d,k)=>d.classList.toggle('on',k===i))}
 const ZSK=['Mesh','Vrishabh','Mithun','Kark','Simha','Kanya','Tula','Vrishchik','Dhanu','Makar','Kumbh','Meen'];
 const ZRG=['21 Mar – 19 Apr','20 Apr – 20 May','21 May – 20 Jun','21 Jun – 22 Jul','23 Jul – 22 Aug','23 Aug – 22 Sep','23 Sep – 22 Oct','23 Oct – 21 Nov','22 Nov – 21 Dec','22 Dec – 19 Jan','20 Jan – 18 Feb','19 Feb – 20 Mar'];
@@ -793,17 +852,43 @@ function sheetHTML(st){
   const T=I[st.lang];
   if(st.sheet==='rashi'){const L=LUCK[st.rashi];return `<div class="veil" data-act="close"></div><div class="sheet hs" role="dialog" aria-label="${T.horo}"><div class="gr"></div><button class="x" data-act="close" aria-label="${T.close}">${ic('close',20)}</button>
     <div class="hs-hero"><span class="hs-med">${zic(st.rashi,40)}</span><div><span class="hs-ov">${T.today} · ${String(T.date).replace(/^[^·,]*[·,]\s*/,'')}</span><b>${T.zod[st.rashi]}</b></div></div>
-    <span class="hs-lbl">Today's reading</span><p class="hs-p">${T.zt[st.rashi]}</p>
+    <span class="hs-lbl">${tr("Today's reading")}</span><p class="hs-p">${T.zt[st.rashi]}</p>
     <div class="hs-luck row"><div class="hs-lt"><small>${T.lnum}</small><span class="hs-v num">${L[0]}</span></div><div class="hs-lt"><small>${T.lcol}</small><span class="hs-v"><span class="hs-dot" style="background:${L[1]}"></span>${T.cols[st.rashi]}</span></div></div></div>`}
-  if(st.sheet==='jap')return `<div class="veil" data-act="close"></div><div class="sheet" role="dialog" aria-label="${T.howMany}"><div class="gr"></div><h4>${T.howMany}</h4><p>${st.chantName||'Om Krishnaya Vasudevaya'}</p><div class="cg">${[11,21,51,108,540,'inf'].map(n=>{const on=(n==='inf'?0:n)===st.target;return `<button class="co ${on?'on':''}" data-act="chant:${n}">${n==='inf'?`<b style="font-size:16px">${T.inf}</b>`:`<b>${n}</b>${T.times}`}</button>`}).join('')}</div><button class="btn pri" style="width:100%;margin-top:16px" data-act="startchant">${T.chant}</button></div>`;
+  if(st.sheet==='jap')return `<div class="veil" data-act="close"></div><div class="sheet" role="dialog" aria-label="${T.howMany}"><div class="gr"></div><h4>${T.howMany}</h4><p>${tr(st.chantName||'Om Krishnaya Vasudevaya')}</p><div class="cg">${[11,21,51,108,540,'inf'].map(n=>{const on=(n==='inf'?0:n)===st.target;return `<button class="co ${on?'on':''}" data-act="chant:${n}">${n==='inf'?`<b style="font-size:16px">${T.inf}</b>`:`<b>${n}</b>${T.times}`}</button>`}).join('')}</div><button class="btn pri" style="width:100%;margin-top:16px" data-act="startchant">${T.chant}</button></div>`;
+  return ''}
+
+/* Profile page. Name, number and plan date are sample content. */
+const APPV='v2.0.9',PLAN_END='19 Jul, 12:50 AM';
+const myGods=st=>GODS.filter(g=>!st.nog[g[0]]);
+const WHEEL=`<svg class="pc-w" viewBox="0 0 200 200" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="34"/>${Array.from({length:16},(_,i)=>`<path transform="rotate(${i*22.5} 100 100)" d="M100 34c-9-10-9-20 0-30 9 10 9 20 0 30z"/>`).join('')}</svg>`;
+function pageHTML(st){
+  if(st.page!=='profile')return '';
+  const T=I[st.lang],my=myGods(st);
+  const row=(i,t,o)=>`<button class="pg-r ${o.c||''}" data-act="${o.a}"><i class="pg-i">${ic(i,20)}</i><span>${tr(t)}${o.s?`<small class="${o.sc||''}">${o.s}</small>`:''}</span>${o.v||''}${ic('chevR',17)}</button>`;
+  const card=st.out?`<div class="pc">${WHEEL}<span class="pc-av">${ic('user',34)}</span><b>${tr("You're logged out")}</b><small>${tr('Log in to see your plan')}</small><button class="btn" data-act="login">${tr('Log in')}</button></div>`
+   :`<div class="pc">${WHEEL}<span class="pc-av">${ic('user',34)}</span><b>${tr('Bhakt Ji')}</b><small>+91 ••••• •••••</small></div>`;
+  const faces=`<em class="pg-f" aria-hidden="true">${my.slice(0,3).map(g=>`<img src="${A(g[1])}" alt="" style="${g[2]}">`).join('')}</em>`,later=t=>'toast:'+T.opening(tr(t));
+  return `<div class="pg" role="region" aria-label="${tr('Bhaktilok Premium')}"><div class="pg-h"><button data-act="close" aria-label="${tr('Back')}">${ic('back',22)}</button><h2>${tr('Bhaktilok Premium')}</h2></div>${card}
+   <div class="pg-g"><h3>${tr('Other Settings')}</h3><div class="pg-l">${st.out?'':row('crown','Your plan',{a:'sheet:plan',s:tr(st.ended?'Premium ends on {d}':'Premium active till {d}',tr(PLAN_END)),sc:'hl'})}${row('globe','App Language',{a:'sheet:lang',v:`<em>${LNAME[st.lang][0]}</em>`})}${row('heart','Choose favourite gods',{a:'sheet:gods',s:tr('{d} selected',my.length),v:faces})}${row('help','Contact Us',{a:later('Contact Us')})}${row('shield','Privacy Policy',{a:later('Privacy Policy')})}${row('file','Terms & Conditions',{a:later('Terms & Conditions')})}${st.out?'':(st.ended?row('rotate','Resume Subscription',{a:'resume'}):row('xcircle','Cancel Subscription',{a:'sheet:cancel',c:'dng'}))+row('logout','Logout',{a:'sheet:logout'})}</div></div>
+   <p class="pg-v">${APPV}</p></div>`}
+function pSheet(st){
+  const wrap=(t,p,b)=>`<div class="veil" data-act="close"></div><div class="sheet" role="dialog" aria-label="${t}"><div class="gr"></div><button class="x" data-act="close" aria-label="${tr('Close')}">${ic('close',20)}</button><h4>${t}</h4>${p?`<p>${p}</p>`:''}${b}</div>`;
+  if(st.sheet==='gods')return wrap(tr('Choose favourite gods'),`${tr('{d} selected',myGods(st).length)}. ${tr('Your home screen follows this list.')}`,`<div class="gp">${GODS.map(g=>{const on=!st.nog[g[0]];return `<button class="${on?'on':''}" data-act="god:${g[0]}" aria-pressed="${on}"><span class="av"><img src="${A(g[1])}" alt="" style="${g[2]}">${on?`<i>${ic('check',14,2.6)}</i>`:''}</span>${tr(g[0])}</button>`}).join('')}</div><div class="sh-b"><button class="btn pri" data-act="close">${tr('Done')}</button></div>`);
+  if(st.sheet==='lang')return wrap(tr('Choose language'),'',`<div class="lp" role="radiogroup" aria-label="${tr('Choose language')}">${LANGS.map(l=>{const on=l===st.lang;return `<button role="radio" aria-checked="${on}" class="${on?'on':''}" data-act="setlang:${l}"><span><b>${LNAME[l][0]}</b>${l==='en'?'':`<small>${LNAME[l][1]}</small>`}</span><i>${on?ic('check',15,2.6):''}</i></button>`}).join('')}</div>`);
+  if(st.sheet==='plan')return wrap(tr('Your plan'),'',`<dl class="sh-d" style="margin-top:12px"><div><dt>${tr('Plan')}</dt><dd>${tr('Bhaktilok Premium')}</dd></div><div><dt>${tr('Status')}</dt><dd>${tr(st.ended?'Cancelled':'Active')}</dd></div><div><dt>${tr(st.ended?'Ends on':'Active till')}</dt><dd>${tr(PLAN_END)}</dd></div></dl><div class="sh-b"><button class="btn pri" data-act="close">${tr('Done')}</button></div>`);
+  if(st.sheet==='cancel')return wrap(tr('Cancel your subscription?'),tr("You keep Premium until {d}. After that, it won't renew.",tr(PLAN_END)),`<div class="sh-b"><button class="btn pri" data-act="close">${tr('Keep Premium')}</button><button class="btn sec dng" data-act="endplan">${tr('Cancel Subscription')}</button></div>`);
+  if(st.sheet==='logout')return wrap(tr('Log out of Bhaktilok?'),tr('You can log in again with your mobile number.'),`<div class="sh-b"><button class="btn pri" data-act="close">${tr('Stay logged in')}</button><button class="btn sec" data-act="dologout">${tr('Logout')}</button></div>`);
   return ''}
 
 function render(ph){
+  CL=S.get(ph).lang;
   const st=S.get(ph),tall=ph.classList.contains('tall');
-  const old=ph.querySelector('.scr'),y=old?old.scrollTop:0,keep={};
+  const old=ph.querySelector('.scr'),y=old?old.scrollTop:0,keep={},pgo=ph.querySelector('.pg'),py=pgo?pgo.scrollTop:0,same=ph._sh===st.sheet;ph._sh=st.sheet;
   ph.querySelectorAll('[data-keep]').forEach(e=>keep[e.dataset.keep]=e.scrollLeft);
-  ph.innerHTML=`<div class="scrn" lang="${st.lang}"><div class="scr"><div class="sb"><span>3:36</span><span class="r"><svg width="16" height="11" viewBox="0 0 16 11"><path d="M1 10h2V7H1zm4 0h2V5H5zm4 0h2V3H9zm4 0h2V1h-2z" fill="currentColor"/></svg><span class="bat"></span></span></div>${homeHTML(st)}</div>${tall?'':miniHTML(st)+orbHTML(st)}${sheetHTML(st)}${st.toast?`<div class="toast">${st.toast}</div>`:''}</div>`;
-  const s=ph.querySelector('.scr');s.scrollTop=y;
+  ph.innerHTML=`<div class="scrn" lang="${st.lang==='hi'?'hi-Latn':st.lang}"><div class="scr"><div class="sb"><span>3:36</span><span class="r"><svg width="16" height="11" viewBox="0 0 16 11"><path d="M1 10h2V7H1zm4 0h2V5H5zm4 0h2V3H9zm4 0h2V1h-2z" fill="currentColor"/></svg><span class="bat"></span></span></div>${homeHTML(st)}</div>${tall||st.page?'':miniHTML(st)+orbHTML(st)}${pageHTML(st)}${sheetHTML(st)||pSheet(st)}${st.toast?`<div class="toast">${st.toast}</div>`:''}</div>`;
+  const s=ph.querySelector('.scr');s.scrollTop=y;s.inert=!!st.page;
+  const pg=ph.querySelector('.pg');if(pg){if(pgo)pg.style.animation='none';pg.scrollTop=py;pg.inert=!!st.sheet}
+  if(same)ph.querySelectorAll('.sheet,.veil').forEach(e=>e.style.animation='none');
   ph.querySelectorAll('[data-keep]').forEach(e=>{if(keep[e.dataset.keep]!=null)e.scrollLeft=keep[e.dataset.keep]});
   const hd=s.querySelector('.hd'),stick=()=>hd.classList.toggle('stuck',s.scrollTop>8);stick();s.addEventListener('scroll',stick,{passive:true});
   const fc=ph.querySelector('.fcar');if(fc)fc.addEventListener('scroll',()=>{const i=Math.max(0,Math.min(FESTS.length-1,Math.round(fc.scrollLeft/(fc.clientWidth-20))));if(i!==st.fi){st.fi=i;fc.parentNode.querySelectorAll('.fdots span').forEach((d,k)=>d.classList.toggle('on',k===i))}},{passive:true});
@@ -813,9 +898,9 @@ function complete(ph,st,i){if(!st.steps[i]){st.steps[i]=1;if(st.steps.every(Bool
 
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;const ph=b.closest('.phone');if(!ph)return;
-  const st=S.get(ph),T=I[st.lang],[act,arg]=b.dataset.act.split(/:(.*)/s);
+  const st=S.get(ph),T=I[st.lang],[act,arg]=b.dataset.act.split(/:(.*)/s);CL=st.lang;
   switch(act){
-    case 'lang':st.lang=LANGS[(LANGS.indexOf(st.lang)+1)%3];render(ph);return toast(ph,I[st.lang].name);
+    case 'setlang':st.lang=arg;st.sheet=null;try{localStorage.setItem('bl-lang',arg)}catch(e){}render(ph);return toast(ph,tr('Language changed'));
     case 'play':{const p=st.play;
       if(p&&p.id===arg){if(p.running){p.acc=el(p);p.running=false}else{p.t0=Date.now();p.running=true}}
       else st.play={id:arg,acc:0,t0:Date.now(),running:true};
@@ -827,7 +912,14 @@ document.addEventListener('click',e=>{
     case 'startchant':{st.sheet=null;const all=complete(ph,st,1);render(ph);return toast(ph,all?T.allDone:T.chantGo(st.target||'∞'))}
     case 'step':{const all=complete(ph,st,2);render(ph);return toast(ph,all?T.allDone:T.shared)}
     case 'rashi':st.rashi=+arg;st.sheet='rashi';break;
-    case 'close':st.sheet=null;break;
+    case 'close':if(st.sheet)st.sheet=null;else st.page=null;break;
+    case 'page':st.page=arg;st.quick=false;st.hint=false;hintDone();break;
+    case 'sheet':st.sheet=arg;break;
+    case 'god':if(!st.nog[arg]&&myGods(st).length===1)return toast(ph,tr('Keep at least one god'));st.nog[arg]=!st.nog[arg];if(st.nog[st.fg])st.fg='all';break;
+    case 'endplan':st.ended=true;st.sheet=null;render(ph);return toast(ph,tr('Subscription cancelled'));
+    case 'resume':st.ended=false;render(ph);return toast(ph,tr('Subscription resumed'));
+    case 'dologout':st.out=true;st.sheet=null;render(ph);ph.querySelector('.pg').scrollTop=0;return toast(ph,tr('Logged out'));
+    case 'login':st.out=false;render(ph);return toast(ph,tr('Logged in'));
     case 'setx':st.set[arg]=1;render(ph);return toast(ph,T.done);
     case 'save':st.saved[arg]=!st.saved[arg];if(st.saved[arg]){render(ph);return toast(ph,T.saved)}break;
     case 'like':st.liked[arg]=!st.liked[arg];break;
