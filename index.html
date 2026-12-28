@@ -218,6 +218,7 @@ footer{padding:40px 0 70px;color:var(--ink2);font-size:13px;border-top:1px solid
 .gods::-webkit-scrollbar{display:none}
 .gd{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;font-weight:500;color:var(--ink2);min-width:50px}
 .gd .av{position:relative;width:50px;height:50px;border-radius:50%;overflow:hidden;background:var(--tint);display:grid;place-items:center;color:var(--cta);box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px #EAD9C4}
+.gd .av.app{background:#FF6C00}
 .gd .av img{width:100%;height:100%;object-fit:cover}
 .gd.on{color:var(--ink);font-weight:700}
 .gd.on .av{box-shadow:0 0 0 2.5px var(--bg),0 0 0 5px var(--saffron)}
@@ -790,7 +791,7 @@ function homeHTML(st){
   OLD-TB-->
 
   <div class="blk"><div class="bh" style="align-items:flex-start"><h3>${T.fav}<small>${favSub(myGods(st).length)}</small></h3><button class="lk" data-act="toast:${T.opening(T.fav)}">${T.more} ${ic('chevR',14)}</button></div>
-   <div class="gods" data-keep="fgods">${[['all','']].concat(myGods(st)).map(g=>{const k=g[0],on=(st.fg||'all')===k;return `<button class="gd ${on?'on':''}" data-act="fgod:${k}" aria-pressed="${on}"><span class="av">${k==='all'?ic('lotus',26):`<img src="${A(g[1])}" alt="" style="${g[2]}">`}</span>${k==='all'?tr('All'):tr(k)}</button>`}).join('')}</div>
+   <div class="gods" data-keep="fgods">${[['all','']].concat(myGods(st)).map(g=>{const k=g[0],on=(st.fg||'all')===k;return `<button class="gd ${on?'on':''}" data-act="fgod:${k}" aria-pressed="${on}"><span class="av${k==='all'?' app':''}">${k==='all'?logo(38,'#fff'):`<img src="${A(g[1])}" alt="" style="${g[2]}">`}</span>${k==='all'?tr('All'):tr(k)}</button>`}).join('')}</div>
    <div class="ucs" data-keep="fv">${FV.filter(x=>(st.fg||'all')==='all'?!st.nog[x[1]]:x[1]===st.fg).map(x=>{const on=st.play&&st.play.id===x[0]&&st.play.running,c=CAT[x[2]];
      const act=x[6]==='set'?`<button class="uc-act set ${st.set[x[0]]?'ok':''}" data-act="setx:${x[0]}" aria-label="${T.set} ${tr(x[3])}">${st.set[x[0]]?ic('check',15,2.4):''}${T.set}</button>`:`<button class="uc-act ${on?'on':''}" data-act="play:${x[0]}" aria-label="${on?T.pause:T.play} ${tr(x[3])}">${ic(on?'pause':'play',18)}</button>`,meta=x[6]==='set'?ic('image',13,2)+'HD':ic('music',13,2)+(TRACK[x[0]]?fmt(TRACK[x[0]].dur):'');
      return `<div class="uc ${on?'playing':''}"><div class="uc-img"><img src="${A(x[4])}" alt="${tr(x[3])}" style="${x[5]}"><span class="uc-chip" style="color:${c[0]}">${ic(c[1],12,2.2)}${tr(x[2])}</span><span class="uc-meta">${meta}</span>${act}</div><b>${tr(x[3])}</b></div>`}).join('')}</div>
